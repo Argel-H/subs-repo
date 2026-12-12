@@ -1,0 +1,230 @@
+version: 1
+
+project:
+  track_name: The Wedding
+  artists:
+    - Sub Urban
+  album_name: A COURTSHIP HORROR
+  cover_url: "https://cdn-images.dzcdn.net/images/cover/3cabfd96c4187c1aece9a0f2831137c3/500x500-000000-80-0-0.webp"
+  isrcs: QT6662628820
+  song_link: "https://www.deezer.com/track/4097197651"
+  audio_url: "b64:aHR0cHM6Ly9maWxlLmdhcmRlbi9hczFRRXdmdWFXMVNOZVhvL1N1YiUyMFVyYmFuJTIwLSUyMFRoZSUyMFdlZGRpbmcub2dn"
+  artist_links:
+    - name: Sub Urban
+      url: "https://www.deezer.com/artist/7815200"
+  social_links:
+    - artist_name: Sub Urban
+      platforms:
+        - platform: Spotify
+          url: "https://open.spotify.com/artist/5Lu9cJbg2psjM9PbYYZBIQ"
+        - platform: Deezer
+          url: "https://www.deezer.com/artist/279945841"
+        - platform: Genius
+          url: "https://genius.com/artists/Sub-urban"
+        - platform: Apple Music
+          url: "https://music.apple.com/gb/artist/429426385"
+        - platform: Tidal
+          url: "https://tidal.com/artist/5873127"
+  streaming_sites:
+    deezer: "https://www.deezer.com/track/4097197651"
+    spotify: null
+    appleMusic: null
+    youtube: null
+    amazonMusic: null
+    soundcloud: null
+    tidal: null
+
+metadata:
+  created_at: 1797070237324
+  updated_at: 1797071900474
+  exported_at: 1797077222715
+
+lyrics:
+  - time_start: 15980
+    time_end: 18350
+    original: I just said the worst
+    translated: Acabo de decir lo peor
+  - time_start: 18350
+    time_end: 23690
+    original: So, now we can't go back to worse
+    translated: Así que ya no podemos volver a estar solo mal
+  - time_start: 23690
+    time_end: 26350
+    original: You won't ever learn
+    translated: Nunca vas a aprender
+  - time_start: 26350
+    time_end: 31540
+    original: "'Cause you don't listen to the words"
+    translated: Porque no escuchas las palabras
+  - time_start: 31540
+    time_end: 35500
+    original: We could go just anywhere you want, want, want
+    translated: Podríamos ir a donde quieras ir, ir, ir
+  - time_start: 35500
+    time_end: 37290
+    original: If you let me have your hand
+    translated: Si me das tu mano
+  - time_start: 37290
+    time_end: 39960
+    original: It's all but done, done, done, done
+    translated: Todo hecho ya está, -tá, -tá, -tá
+  - time_start: 39960
+    time_end: 43250
+    original: We don't have to tell, not anyone, 'one, 'one
+    translated: No hay que decírselo a nadie más, más, más
+  - time_start: 43250
+    time_end: 46710
+    original: Should I give this sudden vow?
+    translated: ¿Debería hacer este voto impulsivo?
+  - time_start: 46710
+    time_end: 50540
+    original: You told me once, I told you twice
+    translated: Me lo dijiste una vez, yo te lo dije dos
+  - time_start: 50540
+    time_end: 54470
+    original: This two-way memory isn't right
+    translated: Esta memoria de los dos no cuadra
+  - time_start: 54470
+    time_end: 58360
+    original: My heart of hearts is paralyzed
+    translated: Lo más profundo de mi corazón se paralizó
+  - time_start: 58360
+    time_end: 64060
+    original: I'd give you 'til the end of time
+    translated: Te daría hasta el fin de los tiempos
+  - time_start: 64060
+    time_end: 66300
+    original: I don't want to hurt
+    translated: No quiero hacer daño
+  - time_start: 66300
+    time_end: 71660
+    original: But every time, you make it hurt
+    translated: Pero siempre haces que duela
+  - time_start: 71660
+    time_end: 74200
+    original: I should spoil you
+    translated: Debería consentirte
+  - time_start: 74200
+    time_end: 79590
+    original: So that you never have to work
+    translated: Para que nunca tengas que trabajar
+  - time_start: 79590
+    time_end: 83260
+    original: We could go just anywhere you want, want, want
+    translated: Podríamos ir a donde quieras ir, ir, ir
+  - time_start: 83260
+    time_end: 85390
+    original: If you let me have your hand
+    translated: Si me das tu mano
+  - time_start: 85390
+    time_end: 87780
+    original: It's all but done, done, done, done
+    translated: Todo hecho ya está, -tá, -tá, -tá
+  - time_start: 87780
+    time_end: 91120
+    original: We don't have to tell, not anyone, 'one, 'one
+    translated: No hay que decírselo a nadie más, más, más
+  - time_start: 91120
+    time_end: 94830
+    original: Should I give this sudden vow?
+    translated: ¿Debería hacer este voto impulsivo?
+  - time_start: 94830
+    time_end: 98380
+    original: You told me once, I told you twice
+    translated: Me lo dijiste una vez, yo te lo dije dos
+  - time_start: 98380
+    time_end: 102270
+    original: This two-way memory isn't right
+    translated: Esta memoria de los dos no cuadra
+  - time_start: 102270
+    time_end: 106440
+    original: My heart of hearts is paralyzed
+    translated: Lo más profundo de mi corazón se paralizó
+  - time_start: 106440
+    time_end: 111270
+    original: I'd give you 'til the end of time
+    translated: Te daría hasta el fin de los tiempos
+  - time_start: 111270
+    time_end: 113520
+    original: Oh, I had a long dream
+    translated: Oh, tuve un largo sueño
+  - time_start: 113520
+    time_end: 116670
+    original: That I had made you a fool
+    translated: En el que te dejaba en ridículo
+  - time_start: 116670
+    time_end: 119690
+    original: I had made you a fool to the world
+    translated: Te dejaba en ridículo ante el mundo
+  - time_start: 119690
+    time_end: 121970
+    original: Oh, how did you make me?
+    translated: Oh, ¿en qué me convertiste?
+  - time_start: 121970
+    time_end: 124850
+    original: Oh, was I always this cruel?
+    translated: Oh, ¿siempre fui tan cruel?
+  - time_start: 124850
+    time_end: 128040
+    original: Was I always this cruel from the start?
+    translated: ¿Siempre fui tan cruel desde el principio?
+  - time_start: 128040
+    time_end: 131040
+    original: Wait, now just a minute, how are we in decay?
+    translated: Espera, solo un minuto, ¿cómo llegamos a esta decadencia?
+  - time_start: 131040
+    time_end: 133400
+    original: Everything I've given
+    translated: Con todo lo que he dado
+  - time_start: 133400
+    time_end: 135690
+    original: There's nothing left to take
+    translated: Ya no queda nada por arrebatar
+  - time_start: 135690
+    time_end: 139440
+    original: Flowers on your doorstep to flowers on your grave
+    translated: De flores en tu puerta a flores en tu tumba
+  - time_start: 139440
+    time_end: 143290
+    original: I think we've succumbed to the void
+    translated: Creo que sucumbimos al vacío
+  - time_start: 143290
+    time_end: 146540
+    original: You told me once, I told you twice
+    translated: Me lo dijiste una vez, yo te lo dije dos
+  - time_start: 146540
+    time_end: 150790
+    original: This two-way memory isn't right
+    translated: Esta memoria selectiva no es justa.
+  - time_start: 150790
+    time_end: 154820
+    original: My heart of hearts is paralyzed
+    translated: Lo más profundo de mi corazón se paralizó
+  - time_start: 154820
+    time_end: 160260
+    original: I'd give you 'til the end of time
+    translated: Te daría hasta el fin de los tiempos
+  - time_start: 160260
+    time_end: 163760
+    original: We could go just anywhere you want, want, want
+    translated: Podríamos ir a donde quieras ir, ir, ir
+  - time_start: 163760
+    time_end: 164970
+    original: If you let me have your hand
+    translated: Si me das tu mano
+  - time_start: 164970
+    time_end: 167820
+    original: It's all but done, done, done, done
+    translated: Todo hecho ya está, -tá, -tá, -tá
+  - time_start: 167820
+    time_end: 171460
+    original: We don't have to tell, not anyone, 'one, 'one
+    translated: No hay que decírselo a nadie más, más, más
+  - time_start: 171460
+    time_end: 174640
+    original: Should I give this sudden vow?
+    translated: ¿Debería jurar este voto sin pensar?
+  - time_start: 174640
+    time_end: 177640
+    original: " "
+    translated: ""
